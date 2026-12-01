@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f0f3f5; color: #233242; font: 16px/1.5 Arial, sans-serif; }
+.wrap { max-width: 930px; margin: auto; padding: 0 24px; }
+header { background: #18374a; color: white; padding: 19px 0; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand strong { display: block; font-size: 23px; }
+.brand small { display: block; color: #d7e5ea; }
+.mark { border: 1px solid #9dbbbf; padding: 8px; border-radius: 6px; font-weight: bold; }
+main.wrap { padding-top: 32px; }
+.panel { background: white; border: 1px solid #cbd6db; border-radius: 8px; padding: 24px 28px; }
+.login-panel { max-width: 510px; margin: 10px auto; }
+h1 { margin: 0 0 12px; font-size: 26px; } h2 { font-size: 19px; margin: 22px 0 10px; }
+p { margin: 0 0 14px; } label { display: block; margin-top: 15px; font-weight: bold; }
+input[type=text], input[type=password] { width: 100%; padding: 10px; border: 1px solid #80939c; border-radius: 4px; font: inherit; margin-top: 5px; }
+button, .button { display: inline-block; background: #176552; color: white; border: 1px solid #176552; border-radius: 4px; padding: 10px 18px; font: inherit; font-weight: bold; cursor: pointer; }
+form .button { margin-top: 20px; } .secondary { background: white; color: #176552; } .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+a { color: #176552; text-decoration: underline; } a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #ad6d11; outline-offset: 3px; }
+.smallText { color: #36545b; font-size: 15px; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; border-bottom: 1px solid #cbd6db; padding-bottom: 15px; margin-bottom: 20px; }
+.balance { background: #e8f3ee; padding: 15px; border-radius: 5px; max-width: 300px; }
+.balance strong, .balance small { display: block; } .balance strong { font-size: 27px; }
+table { width: 100%; border-collapse: collapse; } th, td { padding: 9px 10px; border-bottom: 1px solid #dce5e9; text-align: left; } th { background: #eef4f5; } .money { text-align: right; white-space: nowrap; }
+#oracle-image { margin-top: 18px; display: block; }
+.service { min-height: 230px; padding: 12px 0; border-bottom: 1px solid #dce5e9; }
+footer.wrap { padding-top: 18px; padding-bottom: 24px; color: #53636b; font-size: 13px; }
+#login-message { margin-top: 16px; color: #a32929; }
+@media (max-width: 540px) { .wrap { padding-left: 12px; padding-right: 12px; } .panel { padding: 18px; } table { font-size: 13px; } th, td { padding: 6px; } }

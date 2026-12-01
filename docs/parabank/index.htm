@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo Bank | Customer login</title>
+  <link rel="icon" href="bank.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="login">
+  <header><div class="wrap brand"><span class="mark">DB</span><div><strong>Demo Bank</strong><small>Fictional banking · TESTAR training SUT</small></div></div></header>
+  <main class="wrap">
+<section class="panel login-panel" id="login-panel">
+  <h1>Customer Login</h1>
+  <p>Use the fictional account <strong>john / demo</strong>.</p>
+  <form id="login" name="login" action="overview.htm" method="post" autocomplete="off">
+    <label for="username">Username</label>
+    <input id="username" name="username" type="text" autocomplete="off" required>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="off" required>
+    <input type="submit" class="button" value="Log In">
+  </form>
+  <p id="login-message" role="status" hidden>Invalid demo credentials. Use john / demo.</p>
+</section>
+  </main>
+  <footer class="wrap">Educational simulation. Do not enter real credentials or financial information.</footer>
+</body>
+</html>
