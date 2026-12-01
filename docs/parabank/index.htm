@@ -6,10 +6,12 @@
   <title>Demo Bank | Customer login</title>
   <link rel="icon" href="bank.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <!-- Intentional startup fault for the TESTAR browser console oracle. -->
+  <script>console.error("Demo Bank: intentional browser console error for TESTAR");</script>
   <script src="app.js" defer></script>
 </head>
 <body data-page="login">
-  <header><div class="wrap brand"><span class="mark">DB</span><div><strong>Demo Bank</strong><small>Fictional banking · TESTAR training SUT</small></div></div></header>
+  <header><div class="wrap brand"><span class="mark">DB</span><div><strong>Demo Bank</strong><small>Fictional banking · TESTAR training SUT</small></div><!-- Intentional missing alt attribute for the accessibility oracle. --><img id="startup-oracle-image" src="bank.svg" width="40" height="40"></div></header>
   <main class="wrap">
 <section class="panel login-panel" id="login-panel">
   <h1>Customer Login</h1>
